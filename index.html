@@ -1,0 +1,52 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Todo List App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="Style.css" rel="stylesheet" />
+</head>
+<body>
+
+    <div class="container mt-4">
+
+        <button id="dark-toggle" class="btn btn-dark mb-3">
+            Dark Mode
+        </button>
+
+        <h2 class="text-center mb-3">My Todo List</h2>
+
+        <div class="input-group mb-3">
+            <input id="todo-input"
+                   type="text"
+                   class="form-control"
+                   placeholder="Add a task..." />
+            <button id="add-btn" class="btn btn-primary">Add</button>
+        </div>
+
+        <div class="btn-group w-100 mb-2">
+            <button class="btn btn-outline-secondary filter active" data-filter="all">
+                All
+            </button>
+            <button class="btn btn-outline-secondary filter" data-filter="active">
+                Active
+            </button>
+            <button class="btn btn-outline-secondary filter" data-filter="completed">
+                Completed
+            </button>
+        </div>
+
+        <button id="clear-completed" class="btn btn-warning w-100 mb-2">
+            Clear Completed
+        </button>
+
+        <p id="stats" class="text-center fw-bold mb-2"></p>
+
+        <ul id="todo-list" class="list-group"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

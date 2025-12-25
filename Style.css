@@ -1,0 +1,75 @@
+﻿
+.completed {
+    text-decoration: line-through;
+    background-color: rgba(25, 135, 84, 0.22) !important;
+    color: #f8faf9 !important;
+    font-weight: 500; 
+}
+
+
+body.dark {
+    background-color: #1a1a1a !important;
+    color: #e5e5e5;
+}
+
+    body.dark h2,
+    body.dark p {
+        color: #e5e5e5;
+    }
+
+
+    body.dark .list-group-item {
+        background-color: #232323;
+        color: #e5e5e5;
+        border-color: #2f2f2f;
+    }
+
+
+    body.dark .form-control {
+        background-color: #232323;
+        color: #e5e5e5;
+        border-color: #3a3a3a;
+    }
+
+        body.dark .form-control::placeholder {
+            color: #9ca3af;
+        }
+
+
+    body.dark .btn-primary {
+        background-color: #6b8cff;
+        border-color: #6b8cff;
+        color: #0f172a;
+    }
+
+    body.dark .btn-outline-secondary {
+        color: #d1d5db;
+        border-color: #4b5563;
+    }
+
+        body.dark .btn-outline-secondary.active {
+            background-color: #2f2f2f;
+        }
+
+    body.dark .btn-warning {
+        background-color: #e8b96f;
+        border-color: #e8b96f;
+        color: #1f1f1f;
+    }
+
+    body.dark .btn-danger {
+        background-color: #d07a7a;
+        border-color: #d07a7a;
+    }
+
+    body.dark .btn-success {
+        background-color: #7fb7a0;
+        border-color: #7fb7a0;
+        color: #0f172a;
+    }
+
+    body.dark #dark-toggle {
+        background-color: #e5e7eb;
+        color: #111827;
+    }
+
